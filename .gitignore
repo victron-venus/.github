@@ -19,3 +19,6 @@ logs
 tmp_backup
 *.backup
 *.bak
+A*S.md
+
+AGENTS.md
