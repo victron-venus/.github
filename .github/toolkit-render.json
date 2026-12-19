@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "source": "venus-os-ci-toolkit/scripts/install_release.py",
-  "revision": "fb3079095ed6bd29b80a24247c3aca898e0325ba",
+  "revision": "938ad18533c38edf4022df4bff027d8ec09f9f83",
   "channel": "stable",
   "files": {
     ".github/requirements-workflow-contracts.txt": "e703144716a72ea91b993b49f9741535dab4c90ee55a69009852da4f70477506",
     ".github/workflow-tests/test_workflow_yaml_contracts.py": "1bf3e07f705fb07d9ec83b1050da4b24f80866e9ec0b770cc7c0c73249346f60",
-    ".github/workflows/quality-gate.yml": "6cbb5d37de272aa61cf39c4d02446381198cf1ceae2181216d5cfcf7c6738882",
+    ".github/workflows/quality-gate.yml": "6fd4103dc1c5e121d1c70161e61c3cbeb866ce3eb38a117568bfd95acc59c404",
     ".sonarcloud.properties": "cde1b9cd650a31d1c08d7110680d377340863bab2ca2dac3be3db11b7eb30495",
     "docs/release-workflow.md": "8dcee38c932814375c5f24af2d692bc2102eb7095e121c1fcaa6048e97e2860e",
     "scripts/actionlint_compat.py": "f6dfd402d63eaaee7c22ec2050724edab1b0705b421e7171b8678e57d7f54110",
